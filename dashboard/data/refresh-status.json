@@ -1,1 +1,1 @@
-{"attemptedAt": "2026-11-29T00:11:24.078091+00:00", "status": "failed", "failureStage": "state_boundary", "failureCode": "provider_rejected", "failureProvider": "state"}
+{"attemptedAt": "2026-11-30T00:11:16.577620+00:00", "status": "failed", "failureStage": "state_boundary", "failureCode": "provider_rejected", "failureProvider": "state"}
