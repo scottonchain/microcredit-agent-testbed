@@ -461,6 +461,16 @@ lender of record is named), B8 (payment trace: read November 21 from public endp
 into C5 and D16 as pointers and constraints; re-read on new primary data), and
 the re-entry watch (F12, F11, F7, B3, B11, N9).
 
+## Concrete steps taken on December 1 (daily run, signal-only)
+
+- No signal, no test: no lender of record, account, partner door, consenting
+  group, reviewer finding or dated read (next December 8 and 13). Other lanes'
+  decisions examined: the directions session's PR 515 (D7 tester cohort parked;
+  D17 W4 packet NONE as a standalone deliverable, December 8 decides the
+  direction) changes no row; F11 and F12 stay as they are until the December 8
+  read; D16's PR 514 is rails reads. Receipt in
+  [evidence/lateral-20261201](../evidence/lateral-20261201/README.md).
+
 ## Concrete steps taken on November 30 (daily run, signal-only)
 
 - No signal, no test: no lender of record, account, partner door, consenting
