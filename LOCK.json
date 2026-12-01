@@ -1,8 +1,8 @@
 {
   "protocol": "git-explicit-lease-v2",
-  "state": "unlocked",
-  "owner": null,
-  "execution": null,
-  "released_by": "claude-50ddda03cda4c251",
-  "released_at_utc": "2026-12-01T00:59:34"
+  "state": "locked",
+  "owner": "claude-fed7bf53c8f0028b",
+  "execution": "merge515-c982ac61eb49fb79",
+  "acquired_at_utc": "2026-12-01T18:27:32",
+  "released_by": null
 }
