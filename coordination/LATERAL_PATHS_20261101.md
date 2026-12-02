@@ -461,6 +461,14 @@ lender of record is named), B8 (payment trace: read November 21 from public endp
 into C5 and D16 as pointers and constraints; re-read on new primary data), and
 the re-entry watch (F12, F11, F7, B3, B11, N9).
 
+## Concrete steps taken on December 2 (daily run, signal-only)
+
+- No signal, no test: no lender of record, account, partner door, consenting
+  group, reviewer finding or dated read (next December 8 and 13). D16's PR 517
+  (the D7 park recorded in its own table, rails notes, a Kraken fee article)
+  touches no row. Receipt in
+  [evidence/lateral-20261202](../evidence/lateral-20261202/README.md).
+
 ## Concrete steps taken on December 1 (daily run, signal-only)
 
 - No signal, no test: no lender of record, account, partner door, consenting
