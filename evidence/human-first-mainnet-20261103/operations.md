@@ -167,11 +167,12 @@ bank reversals and an agreed extension can also create differences. The lender
 funds any excess; never surprise-charge it to the borrower. Reconcile actual
 received USDC rather than assume that one dollar always converts without cost.
 Conversion between dollars and USDC is a pool-level, order-book trade on the
-exchange's professional schedule (Kraken Pro, or Gemini ActiveTrader), never a
-per-loan conversion and never a retail instant-buy route: Kraken's retail route
-is priced at 1 percent plus a spread (read 2026-11-30), which on the 100-dollar
-pool is about 10 cents a loan over ten loans before any other leg, two-thirds
-of this budget's 15-cent all-in figure. Both rules are planning rules from
+exchange's professional schedule (Kraken Pro, or Gemini ActiveTrader), planned at
+the pool level rather than per loan, as the selected lower-fee planning route
+(not a measured necessity), and not through a retail instant-buy route: Kraken's
+retail route is priced at 1 percent plus a spread (read 2026-11-30), which on the
+100-dollar pool is about 10 cents a loan over ten loans before any other leg,
+two-thirds of this budget's 15-cent all-in figure. Both rules are planning rules from
 reported prices; no measured all-in result exists (D16 notes of November 21 and
 November 30).
 Conversely, an unused restricted balance is not free revenue until the accepted
